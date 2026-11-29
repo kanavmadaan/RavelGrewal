@@ -36,3 +36,7 @@
     .ravel-reveal-pending, .ravel-reveal-in { animation: none !important; opacity: 1 !important; translate: none !important; }
   }
 }
+
+/* Additional News & Insights navigation entry */
+@media(min-width:851px) and (max-width:1100px){.nav nav{gap:12px;font-size:13px}.nav .logo{width:210px}}
+@media(min-width:851px) and (max-width:950px){.nav{gap:10px}.nav nav{gap:9px;font-size:12px}.nav .logo{width:180px}.nav .button.small{padding:10px;font-size:12px}}

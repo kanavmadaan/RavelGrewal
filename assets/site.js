@@ -13,7 +13,7 @@ const requestedService=q.get('service');const serviceSelect=document.querySelect
   const main = document.querySelector('main');
   if (!main) return;
   const targets = new Map();
-  const groupSelector = '.paths,.service-grid,.stats,.industry-grid,.solution-grid,.journey-steps,.industry-links,.steps,.faq,.checklist';
+  const groupSelector = '.paths,.service-grid,.stats,.industry-grid,.solution-grid,.journey-steps,.industry-links,.steps,.faq,.checklist,.news-grid';
   const add = (element, delay = 0) => {
     if (!element || element.matches('.breadcrumbs,.anchor-marker,script,[hidden]')) return;
     targets.set(element, delay);
