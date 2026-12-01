@@ -85,5 +85,39 @@
     "body": ["On November 30, 2026, the Office of the Chief Information Officer of the Government of Canada said that, over the past several weeks, the government has detected unauthorized activity within its networks that appears to be the result of malicious cyber threat actors using AI-enabled tools. The statement said similar incidents have been detected by other organizations in Canada and around the world, and that some public-facing web pages and services may be taken offline temporarily as a precaution while security patches are applied. Where the government determines that individuals' or organizations' information has been affected, the responsible department will notify them as quickly as possible.", "The same day, Foreign Affairs Minister Anita Anand said Global Affairs Canada became aware on November 25 of a breach involving the New Export Controls Online (NEXCOL) system, which manages export permits. The system was temporarily offline while protective measures were put in place, and all services were restored on November 28. The minister said officials had been directed to contact affected users. As CBC News reported, the government has released few details so far, including who is behind the activity or whether any information was stolen, and it has not named other affected services.", "The Canadian Centre for Cyber Security has separately warned Canadian organizations that threat actors are increasingly using automated and AI-enabled tools to find and attack internet-facing systems. In some activity it described, less than three hours passed between selecting a target and gaining privileged access to cloud systems. Its recommended measures include phishing-resistant multi-factor authentication, immediate patching of internet-facing systems, limiting and regularly reviewing the access given to users and third-party applications, keeping security logs and monitoring for unusual sign-ins, and separating important systems with tested offline backups."],
     "takeaway": "For businesses and accounting firms, two practical points follow. First, the government has not said which services, if any, will be taken offline, so it is sensible not to leave time-sensitive federal filings or applications to the last day. Second, this is a timely prompt to review your own controls: multi-factor authentication on email, cloud accounting and tax software, prompt patching, a current list of which people and apps have access to your systems, and backups that have actually been tested. If you receive a notice about a government breach, confirm it through official channels before clicking links or opening attachments. This is general information only; specific situations should be reviewed with a qualified adviser.",
     "sources": [{"name": "Treasury Board of Canada Secretariat · November 30, 2026", "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"}, {"name": "Global Affairs Canada · November 30, 2026", "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html"}, {"name": "Canadian Centre for Cyber Security · November 21, 2026", "url": "https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks"}, {"name": "Reuters · November 30, 2026", "url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"}, {"name": "CBC News · December 1, 2026", "url": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930"}]
+  },
+  {
+    "slug": "cra-2027-tfsa-limit-indexation",
+    "date": "2026-11-27",
+    "category": "Tax & CRA",
+    "title": "CRA confirms 2027 TFSA limit of $7,500 as tax brackets rise 2.6%",
+    "summary": "The Canada Revenue Agency has published its 2027 indexed amounts. The annual TFSA dollar limit rises to $7,500 from $7,000, and federal tax brackets and most non-refundable credit amounts increase by 2.6% from January 1, 2027.",
+    "figure": "$7,500",
+    "figure_label": "Annual TFSA dollar limit for 2027, up from $7,000 in each of 2024, 2025 and 2026 (CRA)",
+    "body": [
+      "The Canada Revenue Agency has published the inflation-indexed personal income tax and benefit amounts for 2027. The indexation increase for 2027 is 2.6%, compared with 2.0% for 2026. Most of the new amounts, including federal tax bracket thresholds and non-refundable credit amounts, take effect on January 1, 2027. Amounts for certain income-tested benefits, such as the Canada child benefit, are adjusted on July 1 to line up with the benefit year.",
+      "The annual TFSA dollar limit rises to $7,500 for 2027, up from $7,000 in each of the past three years. Under the formula in the Income Tax Act, the limit is indexed to inflation and rounded to the nearest $500, so it moves in steps rather than every year. As Advisor.ca reported on November 27, 2026, a person who has been eligible since the TFSA was introduced in 2009 and has never contributed would have $116,500 of cumulative room in 2027.",
+      "For 2027, the federal bracket thresholds are $60,044, $120,088, $186,157 and $265,203, the taxable income levels above which the 20.5%, 26%, 29% and 33% rates begin. The maximum basic personal amount rises to $16,879 for individuals with net income at or below the 29% bracket threshold, and to $15,214 for those at or above the 33% threshold. The Old Age Security repayment threshold rises to $97,801.",
+      "The CRA has also published 2027 retirement and payroll limits: a money purchase limit of $36,390, an RRSP dollar limit of $35,390 (rising to $36,390 for 2028), and year's maximum pensionable earnings of $76,700 for the Canada Pension Plan. Separately, Budget 2026 proposes to rename the Canada workers benefit as the Build Canada Workers Benefit and enhance it from 2027. The CRA notes that those changes would come into force on Royal Assent, so they are proposed and not yet law."
+    ],
+    "takeaway": "New 2027 TFSA room becomes available on January 1, 2027. Amounts withdrawn from a TFSA during 2026 are generally added back to contribution room on that date, so anyone planning to withdraw and re-contribute may want to think about timing to avoid an over-contribution. Employers should make sure payroll systems pick up the 2027 indexed amounts and CPP earnings limits. Check your own TFSA room in CRA My Account before contributing, and get professional advice for your specific situation.",
+    "sources": [
+      {
+        "name": "Canada Revenue Agency · indexed amounts for 2027 (official table, November 2026)",
+        "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html"
+      },
+      {
+        "name": "Canada Revenue Agency · registered plan limits table, updated December 1, 2026",
+        "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html"
+      },
+      {
+        "name": "Advisor.ca · November 27, 2026",
+        "url": "https://www.advisor.ca/tax/tax-strategies/tfsa-dollar-limit-rises-to-7500-in-2027-cra/"
+      },
+      {
+        "name": "Canada Revenue Agency · Withdrawing from a TFSA",
+        "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html"
+      }
+    ]
   }
 ]
