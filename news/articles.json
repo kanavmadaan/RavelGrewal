@@ -119,5 +119,30 @@
         "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html"
       }
     ]
+  },
+  {
+    "slug": "csa-2026-systemic-risk-survey-cyber-ai",
+    "date": "2026-12-01",
+    "category": "Financial regulation",
+    "title": "Cyber risk tops Canadian securities regulators’ 2026 systemic risk survey as AI concerns rise",
+    "summary": "A Canadian Securities Administrators survey of 445 investment dealers and portfolio managers found cybersecurity was the risk most often rated high, and AI jumped from ninth to fourth. Overall concern about financial system stability was unchanged at 12%.",
+    "figure": "75%",
+    "figure_label": "Share of 445 surveyed dealers and portfolio managers rating cyber a high or very high risk in 2026, up from 70% (CSA)",
+    "body": [
+      "The Canadian Securities Administrators (CSA), the council of provincial and territorial securities regulators, published a summary of its fifth annual Systemic Risk Survey on December 1, 2026. The survey was completed by 445 investment dealers and portfolio managers based in Canada between October 14 and November 2, 2026, a response rate of 46%. The CSA says the results feed into its ongoing work to monitor financial vulnerabilities and reduce systemic risk in Canadian capital markets.",
+      "Overall concern about the stability of the Canadian financial system was unchanged, with 12% of respondents saying they were concerned or very concerned, the same share as in 2025. Cybersecurity moved up from second place to become the risk most often rated high or very high, cited by 75% of respondents compared with 70% a year earlier. Trade-related risks came second at 68%, and 60% rated geopolitical conflict at least a high risk, up from 52%. The CSA notes that respondents rated each risk separately, so the ranking shows how often a risk was rated high rather than a judgment that one risk is more severe than another.",
+      "Concern about artificial intelligence rose sharply. AI moved from ninth to fourth among the rated risks, with 57% of respondents calling it a high or very high risk. Within AI, more than 75% of respondents rated AI-related software vulnerabilities and social engineering as high or very high risks, and 69% said the same of fraud and disinformation. Most respondents saw only a moderate or low risk from AI's effects on equity markets, credit markets and employment. Separately, the share of respondents rating household debt and housing as high risks has been trending down since 2023, when short-term interest rates were higher."
+    ],
+    "takeaway": "The survey reflects the views of capital markets firms and is not a regulatory finding or new rule, but its focus on AI-enabled social engineering and fraud is relevant well beyond the investment industry. For smaller businesses, it is a reasonable prompt to review basic payment controls: confirm any change to supplier or payroll banking details through a known phone number rather than the email or message that made the request, require a second approval for new payees and large transfers, keep software updated and multi-factor authentication turned on, and make sure staff know how to report a suspicious request. Your IT provider and insurer can help assess your own exposure.",
+    "sources": [
+      {
+        "name": "Canadian Securities Administrators · December 1, 2026",
+        "url": "https://www.securities-administrators.ca/news/canadian-securities-regulators-publish-summary-of-2026-systemic-risk-survey-results/"
+      },
+      {
+        "name": "Canadian Securities Administrators · 2026 Systemic Risk Survey summary results, December 1, 2026",
+        "url": "https://www.securities-administrators.ca/csa-activities/csa-systemic-risk-committee/2026-csa-systemic-risk-survey/"
+      }
+    ]
   }
 ]
