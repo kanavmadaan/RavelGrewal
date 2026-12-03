@@ -144,5 +144,43 @@
         "url": "https://www.securities-administrators.ca/csa-activities/csa-systemic-risk-committee/2026-csa-systemic-risk-survey/"
       }
     ]
+  },
+  {
+    "slug": "canada-labour-productivity-q3-2026",
+    "date": "2026-12-03",
+    "category": "Economy & business",
+    "title": "Canadian business productivity falls 0.6% in the third quarter as hours worked jump",
+    "summary": "Statistics Canada reported on December 3, 2026 that business-sector labour productivity fell 0.6% in the third quarter of 2026, as hours worked rose 1.2% and real output grew 0.6%. Unit labour costs rose for a sixth straight quarter.",
+    "figure": "-0.6%",
+    "figure_label": "Quarterly change in Canadian business-sector labour productivity (real GDP per hour worked), third quarter 2026",
+    "body": ["On December 3, 2026, Statistics Canada reported that the labour productivity of Canadian businesses decreased 0.6% in the third quarter of 2026, after rising 1.2% in the second quarter. Labour productivity measures real GDP per hour worked in the business sector. The decline came because hours worked rose 1.2% while real business output grew 0.6%.", "Services-producing businesses led the decline, with productivity down 0.9%, their first decrease in over a year. Productivity in goods-producing businesses fell 0.4% after a 1.9% gain in the second quarter. Productivity decreased in 14 of the 16 main industry sectors, with mining, oil and gas extraction and real estate and rental and leasing the largest contributors to the decline. Agriculture, forestry, fishing and hunting, and construction recorded modest gains.", "Total hours worked in the business sector rose 1.2%, the largest increase since the first quarter of 2023. The number of jobs grew 0.7%, a fourth consecutive quarterly gain, and average hours worked rose 0.5% after falling 0.2% in the second quarter. Hours worked in services-producing businesses rose 1.5%, the fastest pace in over three years.", "Unit labour costs, the cost of wages and benefits needed to produce one unit of real output, rose 0.9% in the quarter as compensation increased 1.5%, outpacing growth in real GDP. It was the sixth consecutive quarterly increase. With this release, Statistics Canada revised its productivity data back to the first quarter of 2023."],
+    "takeaway": "Quarterly productivity figures can swing and are often revised, so one quarter does not make a trend. Still, a sixth straight rise in unit labour costs means labour is costing businesses more for each unit of output across the economy. Business owners may find it useful to compare their own wage growth, hours and output over the same period and to reflect labour costs in pricing and 2027 budgets. These are national, seasonally adjusted figures, not a measure of any one business.",
+    "sources": [
+      {
+        "name": "Statistics Canada · December 3, 2026",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261203/dq261203b-eng.htm"
+      }
+    ]
+  },
+  {
+    "slug": "csa-continuous-disclosure-review-2026",
+    "date": "2026-12-03",
+    "category": "Accounting & controls",
+    "title": "Securities regulators required refilings in 35% of 2026 disclosure reviews, flagging AI claims and cyber risk",
+    "summary": "The Canadian Securities Administrators reported on December 3, 2026 that 35% of the continuous disclosure reviews it completed in the year to March 31, 2026 required companies to refile documents. It also flagged exaggerated AI claims, cyber disclosure and IFRS 18.",
+    "figure": "35%",
+    "figure_label": "Share of CSA continuous disclosure reviews in fiscal 2026 (to March 31, 2026) that required refiling",
+    "body": ["On December 3, 2026, the Canadian Securities Administrators (CSA) published CSA Staff Notice 51-367, its report on the Continuous Disclosure Review Program for the fiscal years ended March 31, 2026 and March 31, 2025. Staff completed 500 reviews in fiscal 2026, down from 653 in fiscal 2025, covering 15% of reporting issuers (19% a year earlier). Of the fiscal 2026 reviews, 35% required a company to refile documents (30% in fiscal 2025), and about 10% led to an enforcement referral, a cease trade order or placement on the default list (11% in fiscal 2025). The CSA notes that companies are chosen for review based on disclosure risk, so the results do not reflect the disclosure quality of all public companies, and year-to-year changes should not be read as trends.", "Management's discussion and analysis (MD&A) again accounted for most refilings. Common problems included forward-looking information built on unsupported assumptions, such as projected revenue, EBITDA or cost savings that were inconsistent with historical results, boilerplate discussion of operations, and related party transactions described without their business purpose, measurement basis or the identity of the related party. In the financial statements, revenue disclosures under IFRS 15 were often too generic, and credit risk disclosures under IFRS 7 were frequently incomplete. Staff also continued to find non-GAAP measures shown without the required reconciliations or given more prominence than the comparable IFRS figure.", "The report notes an increase in companies referring to artificial intelligence in their disclosures, including false, misleading or exaggerated claims about how much they use AI, a practice it calls \"AI washing\". Cyber security disclosure remains a recurring issue. In a 2025 sample review, 87% of the companies reviewed disclosed cyber security risks, up from 61% in 2017, but only 43% gave disclosure specific to their own business, while 37% gave boilerplate or vague disclosure.", "The report also looks ahead to IFRS 18 Presentation and Disclosure in Financial Statements, which applies to annual reporting periods beginning on or after January 1, 2027. IFRS 18 requires certain management-defined performance measures to be disclosed in a note to the financial statements, which brings them within the scope of the audit. Proposed amendments to National Instrument 52-112 on non-GAAP measures, published for comment in November 2025, are intended to keep measures such as adjusted net income subject to that rule. The report was written on the assumption that those amendments take effect as proposed."],
+    "takeaway": "The report is aimed at public companies, but its findings work as a practical checklist for any business that shares financial information with lenders, investors or buyers. Projections should rest on stated assumptions that can be reconciled to past results, revenue and related party dealings should be explained in specific terms, and claims about AI use or cyber readiness should be accurate and specific to the business. Companies that report under IFRS, and their auditors, may want to start mapping the performance measures they use publicly to IFRS 18 before 2027 year ends. Private companies that use ASPE are not directly affected by IFRS 18.",
+    "sources": [
+      {
+        "name": "Canadian Securities Administrators · December 3, 2026",
+        "url": "https://www.securities-administrators.ca/news/canadian-securities-regulators-publish-report-on-continuous-disclosure-reviews-2/"
+      },
+      {
+        "name": "Ontario Securities Commission · CSA Notice 51-367, December 3, 2026",
+        "url": "https://www.osc.ca/en/securities-law/instruments-rules-policies/5/51-367/csa-notice-51-367-continuous-disclosure-review-program-activities-fiscal-years-ended-march-31-2026"
+      }
+    ]
   }
 ]
